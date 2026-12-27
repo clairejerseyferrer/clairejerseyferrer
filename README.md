@@ -110,13 +110,13 @@ class Developer:
 
 **Databases & Data Science**
 
-![MySQL](https://img.shields.io/badge/MySQL-FFC9E3?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MySQL](https://img.shields.io/badge/MySQL-FFD6E8?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B8DDF5?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![Supabase](https://img.shields.io/badge/Supabase-FFD6E8?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-FFE0EE?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Pandas](https://img.shields.io/badge/Pandas-C5E2F5?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-FFE0EE?style=for-the-badge&logo=numpy&logoColor=013243)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-B8DDF5?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-B8DDF5?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Pandas](https://img.shields.io/badge/Pandas-FFD6E8?style=for-the-badge&logo=pandas&logoColor=150458)
+![NumPy](https://img.shields.io/badge/NumPy-B8DDF5?style=for-the-badge&logo=numpy&logoColor=013243)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-FFD6E8?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
 **Desktop GUI Development**
 
@@ -133,8 +133,8 @@ class Developer:
 ![Pytest](https://img.shields.io/badge/pytest-FFD6E8?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 ![Git](https://img.shields.io/badge/Git-B8DDF5?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-FFD6E8?style=for-the-badge&logo=github&logoColor=181717)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-FFE0EE?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Render](https://img.shields.io/badge/Render-C5E2F5?style=for-the-badge&logo=render&logoColor=46E3B7)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-B8DDF5?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Render](https://img.shields.io/badge/Render-FFD6E8?style=for-the-badge&logo=render&logoColor=46E3B7)
 
 </div>
 
